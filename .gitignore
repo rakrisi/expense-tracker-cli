@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local data and generated reports
+expenses.db
+*.db
+*.sqlite
+expenses-*.csv
+
+.DS_Store
